@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.alink:focus {
+  border: 2px solid gray;
+}
+
+.iconns {
+  color: rgb(228, 72, 124);
+}
+
+.iconns:hover {
+  opacity: 0.7;
+}
+
+.carousel-item {
+  height: 100vh;
+}
+
+.carousel-caption {
+  background-color: rgb(0, 0, 0, 0.5);
+  border: solid white 1px;
+  border-radius: 10px;
+  width: 50%;
+  margin: auto;
+  margin-bottom: 20px;
+}
+
+.navbar {
+  background-color: rgb(226, 137, 152);
+}
+
+.boxx {
+  transition: all 0.3s ease-in-out;
+}
+
+.boxx:hover {
+  transform: scale(0.95);
+  transition: all 0.3s ease-in-out;
+
+}
+
+.immigee {
+  width: 100%;
+  height: 70vh;
+  background-image: url(../img/download\ \(61\).jfif);
+  background-attachment: fixed;
+}
+
+.imgee1 {
+  background-image: url(../img/13\ Cute\ Girly\ Wallpapers\ for\ iPhone\ -\ Download\ for\ Free!.jfif);
+  clip-path: polygon(7.1% 0.0%, 100.0% 0.0%, 100.0% 100.0%, 20.1% 100.0%);
+}
+
+.imgee2 {
+  background-image: url(../img/How\ to\ Make\ Easy\ Mochi\ Strawberry\ at\ Home.jfif);
+  clip-path: polygon(0.0% 0.0%, 93.1% 0.0%, 84.4% 100.0%, 0.0% 100.0%);
+}
+
+.imgee3 {
+  background-image: url(../img/download\ \(84\).jfif);
+  clip-path: polygon(7.1% 0.0%, 100.0% 0.0%, 100.0% 100.0%, 20.1% 100.0%);
+}
+
+.imgee4 {
+  background-image: url(../img/download\ \(71\).jfif);
+  clip-path: polygon(0.0% 0.0%, 93.1% 0.0%, 84.4% 100.0%, 0.0% 100.0%);
+}
+
+.immges {
+  background-size: cover;
+  overflow: hidden;
+  height: 350px;
+  transition: ease-in-out 0.1s background-size;
+}
+
+.connn:hover .immges {
+  background-size: 110%;
+  transition: all 0.3s ease-in-out;
+
+}
+
+.hovercard {
+  position: relative;
+}
+
+.hovercard::after {
+  position: absolute;
+  content: "";
+  width: 0;
+  height: 0;
+  top: 0;
+  left: 0;
+  background-color: pink;
+  opacity: 0.10;
+  z-index: 1;
+}
+
+.hovercard:hover::after {
+
+  width: 100%;
+  height: 100%;
+  opacity: 0.10;
+  transition: 0.5s;
+}
+
+.hovercard::before {
+  position: absolute;
+  content: "";
+  width: 0;
+  height: 0;
+  bottom: 0;
+  right: 0;
+  background-color: rgb(184, 78, 95);
+  opacity: 0.10;
+  z-index: 1;
+}
+
+.hovercard:hover::before {
+
+  width: 100%;
+  height: 100%;
+  opacity: 0.10;
+  transition: 0.5s;
+}
+
+.immigoo {
+  width: 100%;
+  height: 50vh;
+  background-image: url(../img/iccc);
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.abbs:hover {
+  transform: scale(1.1);
+}
+
+footer {
+  background-color: rgb(252, 147, 165);
+
+}
+
+/* @media (max-width:768px) { */
+@media (max-width:576px) {
+
+  .immges {
+    clip-path: none;
+    border-radius: 0;
+    width: 96%;
+    margin: auto;
+    height: 300px;
+    object-fit: cover;
+  }
+
+  .text-box {
+    padding: 15px;
+    text-align: center;
+  }
+
+  .divv {
+    height: 660px;
+    margin: 100px 10px;
+  }
+
+  .carrd {
+    margin-top: 150px;
+  }
+
+  .connn2 {
+    height: 700px;
+  }
+
+  .imgee3 {
+    margin: 42px 0px 0px 10px;
+  }
+
+  .linepink {
+    margin: auto;
+  }
+}
